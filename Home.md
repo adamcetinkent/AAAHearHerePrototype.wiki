@@ -1,5 +1,21 @@
 # Adam's Log
 ---
+## 09/02/2016
+
+* Set up Android Studio on laptop (and figured out USB connection to phone)
+* Found hacky parsing strategy for JSON search results
+* Made SearchView accessible through action bar
+* Added CustomListAdapter to show artist & delayed download of images from web!
+
+## TODO:
+* Google Maps markers
+* Search for tracks (option to do either artist or track)
+* Save images so continuous downloading unnecessary
+
+## Longer term TODO:
+* Link to Google/Facebook/Spotify accounts?
+
+---
 ## 08/02/2016
 
 * Installed Ubuntu on laptop
