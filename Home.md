@@ -7,12 +7,12 @@
 * Made SearchView accessible through action bar
 * Added CustomListAdapter to show artist & delayed download of images from web!
 
-## TODO:
+### TODO:
 * Google Maps markers
 * Search for tracks (option to do either artist or track)
 * Save images so continuous downloading unnecessary
 
-## Longer term TODO:
+### Longer term TODO:
 * Link to Google/Facebook/Spotify accounts?
 
 ---
@@ -25,12 +25,12 @@
 * Created Google Maps activity with API
 * Ordered book to teach me how actual Android works
 
-##TODO:
-1 Install Android Studio on laptop
-2 Download images for album art
-3 Create new markers on Google Maps
+### TODO:
+* Install Android Studio on laptop
+* Download images for album art
+* Create new markers on Google Maps
 
-##Longer Term TODO:
-1 Work out how to have a server back end with database (choose Node.js or Ruby?)
-2 Figure out program flow
-3 Figure out notifications
+### Longer Term TODO:
+* Work out how to have a server back end with database (choose Node.js or Ruby?)
+* Figure out program flow
+* Figure out notifications
