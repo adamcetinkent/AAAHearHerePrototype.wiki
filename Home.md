@@ -6,7 +6,7 @@
     Actions seem interesting - is there a way to share directly from Spotify to Here Here?
 * Got Facebook login working
 
-### Week in Review:
+### Week #1 in Review 08/02/2016-12/02/2016:
 
 Good first week, all told. From scratch, have an app which can log in to both Facebook and Google (although only in a very superficial capacity), search Spotify for tracks, returning the results along with downloaded artwork, then place a marker on a Google Maps instance at my current location. 
 
@@ -39,7 +39,7 @@ Might be at the point where I need to start developing a back-end for communicat
 * Save images so continuous downloading unnecessary
 
 ### Longer term TODO:
-* Link to Google/Facebook/Spotify accounts?
+* Link to Google/Facebook/Spotify accounts? (_Google done 11/02/2016; Facebook done 12/02/2016_)
 
 ---
 ## 08/02/2016
@@ -52,9 +52,9 @@ Might be at the point where I need to start developing a back-end for communicat
 * Ordered book to teach me how actual Android works
 
 ### TODO:
-* Install Android Studio on laptop
-* Download images for album art
-* Create new markers on Google Maps
+* Install Android Studio on laptop (_done 09/02/2016_)
+* Download images for album art (_done 09/02/2016_)
+* Create new markers on Google Maps (_done 10/02/2016_)
 
 ### Longer Term TODO:
 * Work out how to have a server back end with database (choose Node.js or Ruby?)
