@@ -1,5 +1,18 @@
 # Adam's Log
 ---
+## 12/02/2016
+
+* Started reading Head-First Android Development
+    Actions seem interesting - is there a way to share directly from Spotify to Here Here?
+* Got Facebook login working
+
+### Week in Review:
+
+Good first week, all told. From scratch, have an app which can log in to both Facebook and Google (although only in a very superficial capacity), search Spotify for tracks, returning the results along with downloaded artwork, then place a marker on a Google Maps instance at my current location. 
+
+Might be at the point where I need to start developing a back-end for communication headaches and database querying, although maybe reading more book and getting a better understanding of the demands of Android would be preferable in the short term. Exciting, productive times, though!
+
+---
 ## 11/02/2016
 
 * Spent ages wrestling with Gradle but now have Google Sign In working
