@@ -6,7 +6,7 @@
     Actions seem interesting - is there a way to share directly from Spotify to Here Here?
 * Got Facebook login working
 
-### Week #1 in Review 08/02/2016-12/02/2016:
+### Week #1 in Review (08/02/2016-12/02/2016)
 
 Good first week, all told. From scratch, have an app which can log in to both Facebook and Google (although only in a very superficial capacity), search Spotify for tracks, returning the results along with downloaded artwork, then place a marker on a Google Maps instance at my current location. 
 
