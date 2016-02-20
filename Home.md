@@ -1,5 +1,31 @@
 # Adam's Log
 ---
+## 20/02/2016
+
+Read about services in HFAD - potentially useful stuff, to be sure, but how best to implement it?
+
+* Added MediaPlayer playback ability to stream 30s clip from Spotify! (although InfoWindows are not interactive - need a UI solution to this!)
+* Added non-posting route into MapsActivity
+
+### Week #1 in Review (15/02/2016-20/02/2016)
+
+A productive week, more learning through the book than actual development on the project. Met with the Imperial team and got some good advice, and quite possibly a partner over a few drinks.
+
+Having a back-end, no matter how incredibly shit it is right now, is huge. Comms and DB management are now part of the system, and all of the complexities of those (and SECURITY) will become bigger issues sooner than later. It will certainly become necessary to think of the ways of implementing the posts, and how to query the database to retrieve them (Dan's quadtree idea might well be a productive path, with a NoSQL database of some kind?).
+
+Being able to play the songs through the phone is a big step - if not programmatically then at least in terms of convincing people of the merits of the idea.
+
+---
+## 19/02/2016
+
+Spent most of the week thus far reading Head-First Android Development and creating a (rudimentary!!!) Ruby on Rails Ubuntu Server on VirtualBox.
+
+* Added async tasks to communicate with backend server
+* Can post new tracks to the database (with fixed message & user_id for now)
+* Map populated from database
+* Map markers are now displayed with a custom adapter allowing for a dynamically downloaded image and track info (by passing the objects into the Marker as JSON "title" and "snippet, then displaying their fields on the far side!)
+
+---
 ## 12/02/2016
 
 * Started reading Head-First Android Development
