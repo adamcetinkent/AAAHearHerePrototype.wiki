@@ -7,7 +7,7 @@ Read about services in HFAD - potentially useful stuff, to be sure, but how best
 * Added MediaPlayer playback ability to stream 30s clip from Spotify! (although InfoWindows are not interactive - need a UI solution to this!)
 * Added non-posting route into MapsActivity
 
-### Week #1 in Review (15/02/2016-20/02/2016)
+### Week #2 in Review (15/02/2016-20/02/2016)
 
 A productive week, more learning through the book than actual development on the project. Met with the Imperial team and got some good advice, and quite possibly a partner over a few drinks.
 
