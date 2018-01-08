@@ -1,5 +1,17 @@
 # Adam's Log
 ---
+## 08/01/2018
+
+Well, needless to say it has been a while! (and that I let this Wiki page slip quite early into the project...)
+
+Booted up the Linux partition on the laptop and had to endure a lot of apt-get updates to even have Android Studio and VirtualBox up and running again. Then all of the Facebook, Google and Spotify APIs had to be updated and the app had to made compatible.
+
+The largest change was the discovery that Spotify now requires OAUTH for all API requests, necessitating a new level of authorisation with a token from their server, and a check that the token is valid before all API requests made by the program. Luckily, this was the right size of problem for me to spend a day elbows deep in the guts of my app again and remember how all of it works. I now have a stable build to present to any potential employers (or investors, maybe?)
+
+So, at some level, Hear Here is alive again!
+
+---
+
 ## 20/02/2016
 
 Read about services in HFAD - potentially useful stuff, to be sure, but how best to implement it?
